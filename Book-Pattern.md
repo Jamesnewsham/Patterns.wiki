@@ -53,4 +53,18 @@ This is where the code will start:
 </ul>
  ```
   
+## When should this pattern be used?
+This pattern should be used when the user wants to book an appointment or service request with a council service. An example of this could be the following: booking a school trip, having a pest control treatment done, booking a taxi driver knowledge test. 
 
+## What does this pattern consist of?
+The book pattern is made up of a calendar style system for choosing the dates for the users booking. This has been properly user tested and critiqued to ensure that it is the best way for completing this task. It also includes the ability to separate appointment times to morning and afternoon. The booking pattern can be used for all different user scenarios (see the section on this page for more detail on these).
+
+## Potential technical changes
+* Implementation of the booking system
+* Implementation of Verint (case management system)
+
+## How will this impact how you work?
+* Manage your bookings through the booking system.
+* Take less ‘in-person’ and ‘over the phone’ bookings as this will now be done via the online form.
+* Updating the new systems where necessary.
+* Training offered if required.
