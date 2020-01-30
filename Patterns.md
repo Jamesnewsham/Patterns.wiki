@@ -1,0 +1,20 @@
+# What are Patterns?
+They are a set of reusable capabilities that we can use to improve the way in which we work with Services.These capabilities can initially help us to develop our Online Journey’s much more quickly and efficiently. The bespoke work currently done with services is something that will be done seperately.
+
+## How do they work?
+We will still be working with services in the same way and going through the same process. However, they have allowed us to see trends and to create reusable capabilities for these trends.
+
+## Who are they for?
+They are for anyone involved in the Journey that we would be looking at during our Discovery process with a service.This includes: Users/Customers, Service teams, Digital by Design and anyone at SMBC needing or enabling service improvement.
+
+# Definitions
+
+## What is a Service Area?
+A service area is the high level service for example ‘Waste Management’ would be an example of a Service area. There is normally one level higher than this, the directorate, which for this example would be ‘Place’
+
+## What is a Service?
+A service is everything you do within your service area. So to use the same example, in the ‘Waste Management’ service area the services could be the following: Bulky Waste, Waste Accumulation, Bin Collection, Additional Bins etc. It is everything that makes up a service area.
+
+## What is a Customer/User Journey?
+These are the different paths that a user can take when going through your service. This is from them contacting your service to having the service offer delivered. A customer journey doesn’t have to be an online journey and in a lot of instances it isn’t. For example, a resident can contact the council via phone.This journey will be mapped out with a service and with the users. The customer journey is only one part of the overall journey and within that customer journey is the online journey.
+
