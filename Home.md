@@ -1,1 +1,2 @@
-Welcome to the Patterns wiki!
+
+![Book](https://user-images.githubusercontent.com/37778927/73451462-95a82400-435f-11ea-9942-623334098d08.png)
