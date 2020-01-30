@@ -16,16 +16,6 @@ This is where the code will start:
 
     
  ```
- <!DOCTYPE html>
-    <html>
-    <head>
-    <style>
-* {box-sizing: border-box;}
-ul {list-style-type: none;}
-body {font-family: Verdana, sans-serif;}
-</style>
-</head>
-<body>
 <h1>CSS Calendar</h1>
 <div class="month">      
   <ul>
@@ -61,7 +51,6 @@ body {font-family: Verdana, sans-serif;}
   <li>12</li>
   <li>13</li>
 </ul>
-</body>
  ```
   
 
