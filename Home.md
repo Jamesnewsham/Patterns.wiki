@@ -25,3 +25,9 @@ They are usually presented as a wireframe (drawing/outline of screen or webpage)
 ![Wireframes](https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png)
 
 ![service and design patterns](https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png)
+
+
+## Research on this pattern
+
+This pattern was originally contributed by Stockport Council.
+[Book Research](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
