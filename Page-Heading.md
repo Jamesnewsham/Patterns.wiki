@@ -31,16 +31,21 @@ Every page must have a main heading coded as an `<h1>`.
 
 </h3>
 
+<br>
+
 For accessibility reasons, if you use a section heading, it should be coded as a paragraph `<p>` tag inside a `<header>`.
+
+<br>
+<br>
 
 ![FireShot Capture 178 - HMRC Assets Frontend components and patterns - hmrc github io](https://user-images.githubusercontent.com/37778927/73829984-ca9ef580-47fb-11ea-8d1e-f44f2c6811a3.png)
 
 <h3>
 
-> ```
-> <header class="page-heading">
->   <h1 class="heading-xlarge">What is your name?</h1>
->   <p class="heading-secondary"><span class="visuallyhidden">This section is </span>Personal details</p>
+>  ```
+>  <header class="page-heading">
+>    <h1 class="heading-xlarge">What is your name?</h1>
+>    <p class="heading-secondary"><span class="visuallyhidden">This section is </span>Personal details</p>
 > </header>
 > ```
 
