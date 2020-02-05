@@ -1,3 +1,8 @@
+> **Book pattern**
+● [Design rules](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
+● [Research](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
+● [Accessible](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
+
 # ‘Book’ user needs 
 
 **Main user needs that our forms need to cater for:**
