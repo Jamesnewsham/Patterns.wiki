@@ -9,6 +9,7 @@
    - [Research]
 - [Book](https://github.com/Jamesnewsham/Patterns/wiki/Book-Pattern)
    - [Research](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
+       - [Research](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
  - [Order]
    - [Research]
  - [Pay]
