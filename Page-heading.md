@@ -16,8 +16,12 @@ You can also include a section heading if it helps the user know where they are 
 
 ## How it works
 Every page must have a main heading coded as an <h1>.
+<br>
+<br>
 
-
+```
 <header class="page-heading">
   <h1 class="heading-xlarge">What is your name?</h1>  
 </header>
+```
+
