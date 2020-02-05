@@ -27,6 +27,10 @@ They are usually presented as a wireframe (drawing/outline of screen or webpage)
 ![service and design patterns](https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png)
 
 
+## Accessibility
+
+This part of the document, we can have a small break down of the accessibility report providing the reader with data such as WCAG rating and what we can do in the future to improve this pattern.
+
 ## Research on this pattern
 
 This pattern was originally contributed by Stockport Council.
