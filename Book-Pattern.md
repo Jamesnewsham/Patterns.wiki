@@ -71,3 +71,12 @@ The book pattern is made up of a calendar style system for choosing the dates fo
 * Take less ‘in-person’ and ‘over the phone’ bookings as this will now be done via the online form.
 * Updating the new systems where necessary.
 * Training offered if required.
+
+## Accessibility
+
+This part of the document, we can have a small break down of the accessibility report providing the reader with data such as WCAG rating and what we can do in the future to improve this pattern.
+
+## Research on this pattern
+
+This pattern was originally contributed by Stockport Council.
+[Book Research](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)
