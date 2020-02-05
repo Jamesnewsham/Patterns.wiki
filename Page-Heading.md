@@ -15,13 +15,13 @@ You can also include a section heading if it helps the user know where they are 
 <br>
 
 ## How it works
-Every page must have a main heading coded as an h1.
+Every page must have a main heading coded as an `<h1>`.
 <br>
 <br>
 
 ![FireShot Capture 177 - HMRC Assets Frontend components and patterns - hmrc github io](https://user-images.githubusercontent.com/37778927/73829537-09807b80-47fb-11ea-951a-64531789d9ac.png)
 
-<h2>
+<h3>
 
 > ```
 > <header class="page-heading">
@@ -29,4 +29,46 @@ Every page must have a main heading coded as an h1.
 > </header>
 > ```
 
-</h2>
+</h3>
+
+For accessibility reasons, if you use a section heading, it should be coded as a paragraph `<p>` tag inside a `<header>`.
+
+![FireShot Capture 178 - HMRC Assets Frontend components and patterns - hmrc github io](https://user-images.githubusercontent.com/37778927/73829984-ca9ef580-47fb-11ea-8d1e-f44f2c6811a3.png)
+
+<h3>
+
+> ```
+> <header class="page-heading">
+>   <h1 class="heading-xlarge">What is your name?</h1>
+>   <p class="heading-secondary"><span class="visuallyhidden">This section is </span>Personal details</p>
+> </header>
+> ```
+
+</h3>
+
+<br>
+
+This makes sure that when using screen readers and other assistive technologies, the page heading and the section heading are:
+
+* separate
+* in the correct source order
+* displayed the correct way
+* read out the correct way
+
+<br>
+
+Change or remove any visually hidden content to meet your users’ needs.
+
+
+# Research
+
+The recommended code has been tested with screen reader users and all browsers, devices and assistive technologies. Research showed it:
+
+* displayed as expected
+* worked consistently across different assistive technologies
+* helped users know where they were in the service
+* did not distract users from their task
+
+<br>
+
+We need more research. If you have used the page heading and section heading, get in touch to share your research findings.
