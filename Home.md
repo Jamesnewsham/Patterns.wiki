@@ -37,4 +37,6 @@ usability and overall quality of our APIs. We've seen web sites and
 books on the topic, but why do we need an API Design Guide, and what
 are the essentials of good API design?
 
-![make image larger](https://raw.githubusercontent.com/wiki/essexcountycouncil/essex-service-pattern-library/images/check-eligibility.png)
+<a href="/Images/Online%20Journey.png" title="View larger image">
+<img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow">
+</a>
