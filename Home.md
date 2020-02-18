@@ -1,3 +1,9 @@
+[What are Patterns?](#What are Patterns?)
+[What are Patterns?](#What are Patterns?)
+[What are Patterns?](#What are Patterns?)
+[What are Patterns?](#What are Patterns?)
+
+
 # What are Patterns?
 They are a set of reusable capabilities that we can use to improve the way in which we work with Services.These capabilities can initially help us to develop our Online Journey’s much more quickly and efficiently. The bespoke work currently done with services is something that will be done seperately.
 
