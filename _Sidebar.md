@@ -1,7 +1,7 @@
 [Home](https://github.com/Jamesnewsham/Patterns/wiki)
 ***
 [User Details]
-<br>
+<br><br>
 [Check]
 <br>
 [Report]
