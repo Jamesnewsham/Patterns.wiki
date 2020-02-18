@@ -36,3 +36,5 @@ enterprise. The principles and practices that we follow determine the
 usability and overall quality of our APIs. We've seen web sites and
 books on the topic, but why do we need an API Design Guide, and what
 are the essentials of good API design?
+
+![make image larger](https://raw.githubusercontent.com/wiki/essexcountycouncil/essex-service-pattern-library/images/check-eligibility.png)
