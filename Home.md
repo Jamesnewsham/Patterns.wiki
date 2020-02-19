@@ -31,7 +31,7 @@ These are the different paths that a user can take when going through your servi
 
 They are usually presented as a wireframe (drawing/outline of screen or webpage) when showing an example to a user. Several wireframes are brought together to produce an online journey.
 
-<img align="right" width="800" height="900" src="https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png"/>
+<img align="centre" width="500" height="500" src="https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png"/>
 
 <img align="right" width="500" height="500" src="https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png"/>
 
