@@ -1,13 +1,12 @@
 ## Contents
- [Overview](#overview)
- 
+ [Overview](#overview) 
  
 [What is a Service?](#what-is-a-service)
 
+<hr>
 
-<hr border: 1px solid red;>
+<br>
 
-<br><br>
 # What are Patterns?
 They are a set of reusable capabilities that we can use to improve the way in which we work with Services.These capabilities can initially help us to develop our Online Journey’s much more quickly and efficiently. The bespoke work currently done with services is something that will be done seperately.
 
