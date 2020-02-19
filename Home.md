@@ -31,9 +31,9 @@ These are the different paths that a user can take when going through your servi
 
 They are usually presented as a wireframe (drawing/outline of screen or webpage) when showing an example to a user. Several wireframes are brought together to produce an online journey.
 
-![Wireframes](https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png)
+<img align="right" width="800" height="900" src="https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png"/>
 
-![service and design patterns](https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png)
+<img align="right" width="500" height="500" src="https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png"/>
 
 ## Overview
 API Design has come of age, and has become a first-class citizen in the
@@ -41,7 +41,3 @@ enterprise. The principles and practices that we follow determine the
 usability and overall quality of our APIs. We've seen web sites and
 books on the topic, but why do we need an API Design Guide, and what
 are the essentials of good API design?
-
-<a href="/Images/Online%20Journey.png" title="View larger image">
-<img src="images/check-eligibility.png" alt="Check eligibility, before you apply user flow">
-</a>
