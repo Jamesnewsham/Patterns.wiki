@@ -1,12 +1,13 @@
 ## Contents
-> [Overview](#overview)
-> 
-> 
-> [What is a Service?](#what-is-a-service)
+ [Overview](#overview)
+ 
+ 
+[What is a Service?](#what-is-a-service)
 
 
-***
+<hr border: 1px solid red;>
 
+<br><br>
 # What are Patterns?
 They are a set of reusable capabilities that we can use to improve the way in which we work with Services.These capabilities can initially help us to develop our Online Journey’s much more quickly and efficiently. The bespoke work currently done with services is something that will be done seperately.
 
@@ -16,6 +17,10 @@ We will still be working with services in the same way and going through the sam
 ## Who are they for?
 They are for anyone involved in the Journey that we would be looking at during our Discovery process with a service.This includes: Users/Customers, Service teams, Digital by Design and anyone at SMBC needing or enabling service improvement.
 
+
+
+
+<br><br>
 # Definitions
 
 ## What is a Service Area?
