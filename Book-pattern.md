@@ -13,7 +13,37 @@
 ●  &nbsp; [Discuss this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research) &nbsp;
 
 
+[— When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— How it works](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Services where this pattern is used](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— What service patterns it is used in](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Status](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Error messages]()<br>
+[— Accessibility statement](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Code examples](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Research into this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Link to next related pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Date of creation + review date](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— Discuss this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+
+[When to use it]() &nbsp; | 
+&nbsp; [What it looks like]() &nbsp; | 
+&nbsp; [How it works]() &nbsp; | 
+&nbsp;[Services where this pattern is used]()&nbsp; | 
+&nbsp; [What service patterns it is used in]() &nbsp; | 
+&nbsp; [Status]() &nbsp; |
+&nbsp; [Error messages]() &nbsp; |
+&nbsp; [Accessibility statement]() &nbsp; | 
+&nbsp; [Code examples]() &nbsp; | 
+&nbsp; [Research into this pattern]() &nbsp; |
+&nbsp; [Link to next related pattern]() &nbsp; |
+&nbsp; [Date of creation + review date]() &nbsp; | 
+&nbsp; [Discuss this pattern]() &nbsp;
+
+|||
 # Booking an appointment or a service request
+
 
 Request an appointment or a service request through an online form. This can accomodate any service specific rules.
 Estabish what systems are required to support this pattern and how this pattern will affect your customer journey and other patterns.
