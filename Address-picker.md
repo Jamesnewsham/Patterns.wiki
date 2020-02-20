@@ -81,18 +81,82 @@ We are 75% complete.
 
 Error messages should be styled like this:
 
+<img src="https://user-images.githubusercontent.com/37778927/74935423-21055a00-53e0-11ea-8a5f-a30afdeb05e1.png"/>
+
 <br>
 
-## Accessibility statement (how many devices it is tested in, known issues etc.)
+## Accessibility statement
+
+Accessibility testing is the process of testing the pattern for ease of use with certain disabilities.
+It is done to ensure to that any new component can easily be accessible by physically disabled individuals despite any respective handicaps.
+
+This pattern has a rating of: AA
+
+### Improvements
+
+to make it AAA we need to add voice search. 
 
 <br>
 
 ## Code examples/links to GDS
 
+ ```
+<fieldset class="govuk-fieldset">
+  <legend class="govuk-fieldset__legend govuk-fieldset__legend--xl">
+    <h1 class="govuk-fieldset__heading">
+      What is your address?
+    </h1>
+  </legend>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="address-line-1">
+      Building and street <span class="govuk-visually-hidden">line 1 of 2</span>
+    </label>
+    <input class="govuk-input" id="address-line-1" name="address-line-1" type="text" autocomplete="address-line1">
+  </div>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="address-line-2">
+      <span class="govuk-visually-hidden">Building and street line 2 of 2</span>
+    </label>
+    <input class="govuk-input" id="address-line-2" name="address-line-2" type="text" autocomplete="address-line2">
+  </div>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="address-town">
+      Town or city
+    </label>
+    <input class="govuk-input govuk-!-width-two-thirds" id="address-town" name="address-town" type="text" autocomplete="address-level2">
+  </div>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="address-county">
+      County
+    </label>
+    <input class="govuk-input govuk-!-width-two-thirds" id="address-county" name="address-county" type="text">
+  </div>
+
+  <div class="govuk-form-group">
+    <label class="govuk-label" for="address-postcode">
+      Postcode
+    </label>
+    <input class="govuk-input govuk-input--width-10" id="address-postcode" name="address-postcode" type="text" autocomplete="postal-code">
+  </div>
+
+</fieldset>
+ ```
+
 <br>
 
 ## Research into this pattern
 
+We outlined two user flows that is used depending on weather the form is specifically for a Stockport resident only or not. ​
+
+For Stockport resident only forms, we now have added some IAG stating: "You must live in Stockport" this being a second genital note to for the user. ​
+
+If the user types in a Stockport postcode, the system would find their address as normally. ​
+
+For users with new builds they would still have a valid Stockport postcode but their house number may take time to enter the system, so we have put the ability to input their address manually. ​
 <br>
 
 ## Link to next related pattern
