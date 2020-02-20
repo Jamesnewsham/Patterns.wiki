@@ -1,4 +1,4 @@
-**Address picker**
+**Contents**
 
 [— When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
 [— What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
