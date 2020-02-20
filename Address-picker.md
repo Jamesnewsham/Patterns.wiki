@@ -13,6 +13,5 @@ _**Address picker**_
 &nbsp; [Link to next related pattern]() &nbsp; |
 &nbsp; [Date of creation + review date]() &nbsp; | 
 &nbsp; [Discuss this pattern]() &nbsp;
-***
 
-<hr align="center" width="20%" />
+<hr width="25%" />
