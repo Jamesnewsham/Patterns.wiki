@@ -1,24 +1,23 @@
 **Contents**
 
-[— When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— How it works](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Services where this pattern is used and link to test example](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— What service patterns it is used in](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Status](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Error messages]()<br>
-[— Accessibility statement](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Code examples](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Research into this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Link to next related pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Date of creation + review date](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[— Discuss this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[— When to use it](#when-to-use-it)<br>
+[— What it looks like](#what-it-looks-like)<br>
+[— How it works](#how-it-works)<br>
+[— Services where this pattern is used and link to test example](#services-where-this-pattern-is-used-and-link-to-test-example)<br>
+[— Status](#status-where-we-are-with-the-development-next-steps-for-development)<br>
+[— Error messages](#error-messages)<br>
+[— Accessibility statement](#accessibility-statement)<br>
+[— Code examples](#code-exampleslinks-to-GDS)<br>
+[— Research into this pattern](#research-into-this-pattern)<br>
+[— Link to next related pattern](#link-to-next-related-pattern)<br>
+[— Date of creation + review date](#date-of-creation--review-date)<br>
+[— Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
 
 
 
-## When to use it (user needs)
+## When to use it
 Help users provide an address using one of the following:
 
 * Address lookup
@@ -27,7 +26,7 @@ Help users provide an address using one of the following:
 
 <br>
 
-## What it looks like (flow or images)
+## What it looks like
 
 <br>
 
@@ -36,7 +35,7 @@ Help users provide an address using one of the following:
 <br>
 <br>
 
-## How it works (logic, behaviour, content rules)
+## How it works
 
 An address lookup lets users specify a UK address by entering their postcode and selecting their address from a list. There is also an option to enter a street name or number.
 
@@ -157,13 +156,27 @@ For Stockport resident only forms, we now have added some IAG stating: "You must
 If the user types in a Stockport postcode, the system would find their address as normally. ​
 
 For users with new builds they would still have a valid Stockport postcode but their house number may take time to enter the system, so we have put the ability to input their address manually. ​
+
+
+**Non Stockport resident**
+![FireShot Capture 213 - Digital by Design - Address picker - Non Stockport resident - journey_ - stockportcouncil sharepoint com](https://user-images.githubusercontent.com/37778927/74939149-506b9500-53e7-11ea-86c1-e6b215992e26.png)
+
+**Stockport resident**
+![FireShot Capture 214 - Digital by Design - Address picker - Non Stockport resident - journey_ - stockportcouncil sharepoint com](https://user-images.githubusercontent.com/37778927/74939151-51042b80-53e7-11ea-9579-5953baf253f5.png)
+
+
 <br>
 
 ## Link to next related pattern
 
+[Pattern 1]()<br>
+[Pattern 2]()<br>
+
 <br>
 
 ## Date of creation + review date
+
+This pattern was created 20.02.20 and will be review 20.08.20
 
 <br>
 
