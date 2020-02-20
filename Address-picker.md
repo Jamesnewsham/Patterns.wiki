@@ -16,12 +16,15 @@ _**Address picker**_
 
 <hr>
 
+
+
 # When to use it (user needs)
 Help users provide an address using one of the following:
 
 * Address lookup
 * Multiple text inputs
 * Textarea
+
 
 # What it looks like (flow or images)
 
