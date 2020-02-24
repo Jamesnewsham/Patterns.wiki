@@ -1,1 +1,1 @@
-[- Back to top ](#when-to-use-it)<br>
+[- Back to top ](#contents)
