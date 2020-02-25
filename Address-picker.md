@@ -152,7 +152,7 @@ to make it AAA we need to add voice search.
 
 We outlined two user flows that is used depending on weather the form is specifically for a Stockport resident only or not. ​
 
-For Stockport resident only forms, we now have added some IAG stating: "You must live in Stockport" this being a second genital note to for the user. ​
+For Stockport resident only forms, we now have added some IAG stating: "You must live in Stockport" this being a second note to for the user. ​
 
 If the user types in a Stockport postcode, the system would find their address as normally. ​
 
