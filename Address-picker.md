@@ -1,18 +1,18 @@
 ## **Contents**
 
-[- When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- How it works](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Services where this pattern is used](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- What service patterns it is used in](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Status](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Error messages]()<br>
-[- Accessibility statement](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Code examples](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Research into this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Link to next related pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Date of creation + review date](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
-[- Discuss this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– How it works](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Services where this pattern is used](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– What service patterns it is used in](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Status](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Error messages]()<br>
+[– Accessibility statement](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Code examples](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Research into this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Link to next related pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Date of creation + review date](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
+[– Discuss this pattern](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research)<br>
 
 <hr>
 
