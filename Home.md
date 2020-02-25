@@ -31,11 +31,11 @@ A service is everything you do within your service area. So to use the same exam
 ## What is a Customer/User Journey?
 These are the different paths that a user can take when going through your service. This is from them contacting your service to having the service offer delivered. A customer journey doesn’t have to be an online journey and in a lot of instances it isn’t. For example, a resident can contact the council via phone.This journey will be mapped out with a service and with the users. The customer journey is only one part of the overall journey and within that customer journey is the online journey.
 
-<img align="right" width="500" height="100" src="https://user-images.githubusercontent.com/37778927/73455005-246c6f00-4367-11ea-8944-9ebd763850b8.png"/>
+<img align="right" width="400" height="100" src="https://user-images.githubusercontent.com/37778927/73455005-246c6f00-4367-11ea-8944-9ebd763850b8.png"/>
 
 They are usually presented as a wireframe (drawing/outline of screen or webpage) when showing an example to a user. Several wireframes are brought together to produce an online journey.
 
-<img align="centre" width="500" height="500" src="https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png"/>
+<img src="https://user-images.githubusercontent.com/37778927/73455015-29c9b980-4367-11ea-9933-5f2787eb4654.png"/>
 
 <img align="right" width="500" height="500" src="https://user-images.githubusercontent.com/37778927/73524188-87601380-4404-11ea-88ea-75dcc0d6ef45.png"/>
 
