@@ -3,7 +3,7 @@
 
 **<p>Design</p>**
 [User Details]
-<br><br>
+<br>
 [Check]
 <br>
 [Report]
@@ -25,7 +25,7 @@
 
 ***
 
-[Service]
+**<p>Service</p>**
 [User Details]
 <br>
 [Check]
