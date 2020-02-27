@@ -1,5 +1,5 @@
 ## Contents
-[– What are Patterns?](#what-is-a-patterns)
+[– What are Patterns?](#what-are-patterns)
 <br>
 [– How do they work?](#how-do-they-work)
 <br>
