@@ -1,4 +1,4 @@
-<p Previous a href="https://github.com/Jamesnewsham/Patterns/wiki/Address-picker" title="Previous page">
+<a href="https://github.com/Jamesnewsham/Patterns/wiki/Address-picker" title="Previous page">
 
 <img align="left" width="50px" src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/9.5-512.png" alt="Check eligibility, before you apply user flow"></a>
 
