@@ -6,7 +6,7 @@
 [– Who are they for?](#who-are-they-for)
 <br>
 <br>
-**[Definitions](#definitions)**
+[– Definitions](#definitions)
 <br>
 [– What is a service area?](#what-is-a-service-area)
 <br>
