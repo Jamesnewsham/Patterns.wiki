@@ -3,15 +3,15 @@
 [– When to use it](#when-to-use-it)<br>
 [– What it looks like](#what-it-looks-like)<br>
 [– How it works](#how-it-works)<br>
-[– Services where this pattern is used](#services-where-this-pattern-is-used)<br>
+[– Services where this pattern is used](#services-where-this-pattern-is-used-and-link-to-test-example)<br>
 [– What service patterns it is used in](#what-service-patterns-it-is-used-in)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Code examples](#code-examples)<br>
+[– Code examples](#code-exampleslinks-to-gds)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Link to next related pattern](#link-to-next-related-pattern)<br>
-[– Date of creation + review date](#date-of-creationreview-date)<br>
+[– Date of creation + review date](#date-of-creation--review-date)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -68,7 +68,7 @@ This pattern is used in:
 
 <br>
 
-## Status (where we are with the development, next steps for development)
+## Status
 
 We are 75% complete.
 
