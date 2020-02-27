@@ -1,1 +1,1 @@
-[- Back to top ](#contents)
+[Back to top](#contents)
