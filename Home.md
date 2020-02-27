@@ -1,8 +1,19 @@
 ## Contents
- [Overview](#overview) 
- 
-[What is a Service?](#what-is-a-service)
-
+**[What are Patterns?](#what-is-a-patterns)**
+<br>
+[– How do they work?](#how-do-they-work)
+<br>
+[– Who are they for?](#who-are-they-for)
+<br>
+<br>
+**[Definitions](#definitions)**
+<br>
+[– What is a service area?](#what-is-a-service-area)
+<br>
+[– What is a service?](#what-is-a-service)
+<br>
+[– What is a customer/user journey?](#What-is-a-customeruser-journey)
+<br>
 <hr>
 
 <br>
@@ -22,13 +33,13 @@ They are for anyone involved in the Journey that we would be looking at during o
 <br><br>
 # Definitions
 
-## What is a Service Area?
+## What is a service area?
 A service area is the high level service for example ‘Waste Management’ would be an example of a Service area. There is normally one level higher than this, the directorate, which for this example would be ‘Place’
 
-## What is a Service?
+## What is a service?
 A service is everything you do within your service area. So to use the same example, in the ‘Waste Management’ service area the services could be the following: Bulky Waste, Waste Accumulation, Bin Collection, Additional Bins etc. It is everything that makes up a service area.
 
-## What is a Customer/User Journey?
+## What is a customer/user journey?
 These are the different paths that a user can take when going through your service. This is from them contacting your service to having the service offer delivered. A customer journey doesn’t have to be an online journey and in a lot of instances it isn’t. For example, a resident can contact the council via phone.This journey will be mapped out with a service and with the users. The customer journey is only one part of the overall journey and within that customer journey is the online journey.
 
 <img align="right" width="400" height="100" src="https://user-images.githubusercontent.com/37778927/73455005-246c6f00-4367-11ea-8944-9ebd763850b8.png"/>
