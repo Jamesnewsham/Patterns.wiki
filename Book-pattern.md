@@ -1,3 +1,5 @@
+## **Contents**
+
 ●  &nbsp; [When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research) &nbsp;
 ●  &nbsp; [What it looks like](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research) &nbsp;
 ●  &nbsp; [How it works](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research) &nbsp;
