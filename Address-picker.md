@@ -1,7 +1,6 @@
 ## **Contents**
 
-[– When to use it](#when-to-use-it)<br>
-[– What it looks like](#what-it-looks-like)<br>
+[– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
 [– Services where this pattern is used](#services-where-this-pattern-is-used-and-link-to-test-example)<br>
 [– Status](#status)<br>
@@ -17,7 +16,7 @@
 
 
 
-## When to use it
+## User needs
 Help users provide an address using one of the following:
 
 * Address lookup
@@ -26,16 +25,26 @@ Help users provide an address using one of the following:
 
 <br>
 
-## What it looks like
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/37778927/74920401-091fdd00-53c4-11ea-9da6-6012149d0473.png"/>
-
-<br>
-<br>
 
 ## How it works
+We outlined two user flows that depend on whether the form is specifically for a Stockport resident-only journey or if the form is open to a broader audience outside the borough.
+
+For Stockport resident only forms, we now have added some IAG: "You must live in Stockport". ​
+
+If the user types in a Stockport postcode, the system would find their address as normally. ​
+
+For users with new builds they would still have a valid Stockport postcode but their house number may take time to enter the system, so we have put the ability to input their address manually. ​
+
+<a href="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20213%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" title="View larger image">
+
+<img src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20213%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" alt="Check eligibility, before you apply user flow"></a>
+
+
+<a href="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20214%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" title="View larger image">
+
+<img src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20214%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" alt="Check eligibility, before you apply user flow"></a>
+
+<br>
 
 An address lookup lets users specify a UK address by entering their postcode and selecting their address from a list. There is also an option to enter a street name or number.
 
@@ -57,13 +66,8 @@ You should allow postcodes that contain upper and lower case letters, no spaces,
 
 ## Services where this pattern is used and link to test example.
 
-This pattern is used in: 
-* Book a pest control treatment
-* Book a school trip
-* Book a specialist debt advice appointment
-* Book a taxi driver knowledge test
-
-[Link-to-test]().
+Please click the link to explore what serice this pattern is used in:
+[Link-to-master-file]().
 
 <br>
 
@@ -86,14 +90,15 @@ Error messages should be styled like this:
 
 ## Accessibility statement
 
-Accessibility testing is the process of testing the pattern for ease of use with certain disabilities.
-It is done to ensure to that any new component can easily be accessible by physically disabled individuals despite any respective handicaps.
-
 This pattern has a rating of: AA
+
+Accessibility testing is the process of testing the pattern for ease of use with certain disabilities.
+[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+
 
 ### Improvements
 
-to make it AAA we need to add voice search. 
+To make it AAA we need to add voice search.
 
 <br>
 
@@ -149,15 +154,6 @@ to make it AAA we need to add voice search.
 
 ## Research into this pattern
 
-We outlined two user flows that is used depending on weather the form is specifically for a Stockport resident only or not. ​
-
-For Stockport resident only forms, we now have added some IAG stating: "You must live in Stockport" this being a second note to for the user. ​
-
-If the user types in a Stockport postcode, the system would find their address as normally. ​
-
-For users with new builds they would still have a valid Stockport postcode but their house number may take time to enter the system, so we have put the ability to input their address manually. ​
-
-
 **Non Stockport resident**
 ![FireShot Capture 213 - Digital by Design - Address picker - Non Stockport resident - journey_ - stockportcouncil sharepoint com](https://user-images.githubusercontent.com/37778927/74939149-506b9500-53e7-11ea-86c1-e6b215992e26.png)
 
@@ -191,4 +187,3 @@ alt="IMAGE ALT TEXT HERE" width="50%" border="10" /></a>
 
 
 <br>
-
