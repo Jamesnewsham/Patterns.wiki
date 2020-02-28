@@ -101,7 +101,7 @@ to make it AAA we need to add voice search.
 
 ## Code examples/links to GDS
 
- ```
+ ``` js
 <fieldset class="govuk-fieldset">
   <legend class="govuk-fieldset__legend govuk-fieldset__legend--xl">
     <h1 class="govuk-fieldset__heading">
