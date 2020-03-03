@@ -73,7 +73,7 @@ Please click the link to explore what serice this pattern is used in:
 
 ## Status
 
-We are 75% complete.
+Work in progress:
 
 * Further research is needed into understanding what Verint needs and how it handles the data such as adding a new input of house numbers/ entering other people's data.​
 * Set rules for the pattern.​
@@ -98,7 +98,9 @@ Accessibility testing is the process of testing the pattern for ease of use with
 
 ### Improvements
 
-To make it AAA we need to add voice search.
+To make it AAA, we need to:
+
+* Add voice search.
 
 <br>
 
@@ -154,12 +156,7 @@ To make it AAA we need to add voice search.
 
 ## Research into this pattern
 
-**Non Stockport resident**
-![FireShot Capture 213 - Digital by Design - Address picker - Non Stockport resident - journey_ - stockportcouncil sharepoint com](https://user-images.githubusercontent.com/37778927/74939149-506b9500-53e7-11ea-86c1-e6b215992e26.png)
-
-**Stockport resident**
-![FireShot Capture 214 - Digital by Design - Address picker - Non Stockport resident - journey_ - stockportcouncil sharepoint com](https://user-images.githubusercontent.com/37778927/74939151-51042b80-53e7-11ea-9579-5953baf253f5.png)
-
+[Link to new wiki]()
 
 <br>
 
@@ -178,7 +175,7 @@ This pattern was created 20.02.20 and will be review 20.08.20
 
 ## Discuss this pattern
 
-
+Pause
 
 <br>
 
