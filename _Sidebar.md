@@ -8,7 +8,7 @@
 <br>
 [Check]
 <br>
-[Report]
+[Report an asset](https://github.com/Jamesnewsham/Patterns/wiki/Report-an-asset)
 <br>
 [Track]
 <br>
