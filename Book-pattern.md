@@ -1,4 +1,4 @@
-[Address]() &nbsp; | &nbsp;
+&nbsp; &nbsp;[Address]() &nbsp; | &nbsp;
 &nbsp; [Name]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Date of birth]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Council tax]() &nbsp; &nbsp; | &nbsp;
