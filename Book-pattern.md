@@ -3,7 +3,7 @@
 &nbsp; [Date of birth]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Council tax]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Phone and email]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Dates]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Dates]() &nbsp; &nbsp; &nbsp; | &nbsp;
 &nbsp; [Direct Debit]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Add or remove a person]() &nbsp; &nbsp; | &nbsp;
 &nbsp; [Unique pupil number]() &nbsp; &nbsp; | &nbsp;
