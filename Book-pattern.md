@@ -1,13 +1,16 @@
-&nbsp; &nbsp;[Address]() &nbsp; | &nbsp;
-&nbsp; [Name]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Date of birth]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Council tax]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Phone and email]() &nbsp; &nbsp; | &nbsp;
-&nbsp; &nbsp; [Dates]() &nbsp; &nbsp; &nbsp; | &nbsp;
-&nbsp; [Direct Debit]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Add or remove a person]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Unique pupil number]() &nbsp; &nbsp; | &nbsp;
-&nbsp; [Appeal reference]() &nbsp; &nbsp; | &nbsp;
+[Address]() &nbsp; | 
+&nbsp; [Name]() &nbsp; |
+&nbsp; [Date of birth]() &nbsp; 
+
+[Council tax]() &nbsp; |
+&nbsp; [Phone and email]() &nbsp; |
+&nbsp; [Dates]() &nbsp;
+
+[Direct Debit]() &nbsp; | 
+&nbsp; [Add or remove a person]() &nbsp; |
+&nbsp; [Unique pupil number]() &nbsp; 
+
+[Appeal reference]() &nbsp; | 
 &nbsp; [Police report details]() &nbsp;
 
 
