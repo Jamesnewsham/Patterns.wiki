@@ -1,3 +1,23 @@
+[Address]() &nbsp; | &nbsp;
+&nbsp; [Name]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Date of birth]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Council tax]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Phone and email]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Dates]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Direct Debit]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Add or remove a person]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Unique pupil number]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Appeal reference]() &nbsp; &nbsp; | &nbsp;
+&nbsp; [Police report details]() &nbsp;
+
+
+
+
+
+
+
+
+
 ## **Contents**
 
 ●  &nbsp; [When to use it](https://github.com/Jamesnewsham/Patterns/wiki/Book-Research) &nbsp;
