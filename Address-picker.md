@@ -1,3 +1,16 @@
+[Address]() &nbsp; | 
+&nbsp; [Name]() &nbsp; |
+&nbsp; [Date of birth]() &nbsp; 
+[Council tax]() &nbsp; |
+&nbsp; [Phone and email]() &nbsp; |
+&nbsp; [Dates]() &nbsp;
+[Direct Debit]() &nbsp; | 
+&nbsp; [Add or remove a person]() &nbsp; |
+&nbsp; [Unique pupil number]() &nbsp; 
+[Appeal reference]() &nbsp; | 
+&nbsp; [Police report details]() &nbsp;
+
+
 ## **Contents**
 
 [– User needs](#user-needs)<br>
