@@ -4,7 +4,7 @@
 **<p>Design</p>**
 [User Details]
 <br>
-[Add/remove another person](https://github.com/Jamesnewsham/Patterns/wiki/Add-or-remove-another-person)
+[Add/remove person](https://github.com/Jamesnewsham/Patterns/wiki/Add-or-remove-another-person)
 <br>
 [Address picker](https://github.com/Jamesnewsham/Patterns/wiki/Address-picker)
 <br>
