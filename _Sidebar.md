@@ -10,6 +10,8 @@
 <br>
 [Name](https://github.com/Jamesnewsham/Patterns/wiki/Name)
 <br>
+[Phane and email](https://github.com/Jamesnewsham/Patterns/wiki/Phone-and-email)
+<br>
 [Check]
 <br>
 [Report an asset](https://github.com/Jamesnewsham/Patterns/wiki/Report-an-asset)
@@ -20,7 +22,7 @@
 <br>
 [Order]
 <br>
-[Pay]
+[Pay](https://github.com/Jamesnewsham/Patterns/wiki/Pay)
 <br>
 [Success page and Error messages]
 <br>
