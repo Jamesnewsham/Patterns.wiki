@@ -1,16 +1,3 @@
-[Address]() &nbsp; | 
-&nbsp; [Name]() &nbsp; |
-&nbsp; [Date of birth]() &nbsp; 
-[Council tax]() &nbsp; |
-&nbsp; [Phone and email]() &nbsp; |
-&nbsp; [Dates]() &nbsp;
-[Direct Debit]() &nbsp; | 
-&nbsp; [Add or remove a person]() &nbsp; |
-&nbsp; [Unique pupil number]() &nbsp; 
-[Appeal reference]() &nbsp; | 
-&nbsp; [Police report details]() &nbsp;
-
-
 ## **Contents**
 
 [– User needs](#user-needs)<br>
@@ -28,76 +15,76 @@
 <hr>
 
 
-
 ## User needs
-Help users provide an address using one of the following:
+This pattern is to help users provide an address, using one of the following: 
 
 * Address lookup
 * Multiple text inputs
-* Textarea
 
 <br>
 
 
 ## How it works
-We outlined two user flows that depend on whether the form is specifically for a Stockport resident-only journey or if the form is open to a broader audience outside the borough.
 
-For Stockport resident only forms, we now have added some IAG: "You must live in Stockport". ​
-
-If the user types in a Stockport postcode, the system would find their address as normally. ​
-
-For users with new builds they would still have a valid Stockport postcode but their house number may take time to enter the system, so we have put the ability to input their address manually. ​
-
-<a href="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20213%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" title="View larger image">
-
-<img src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20213%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" alt="Check eligibility, before you apply user flow"></a>
+The address picker identifies a Stockport address by having users entering their postcode and selecting their address from a list. For occasions where necessary, there is also an option to enter address manually. 
 
 
-<a href="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20214%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" title="View larger image">
+### Address picker 
 
-<img src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/FireShot%20Capture%20214%20-%20Digital%20by%20Design%20-%20Address%20picker%20-%20Non%20Stockport%20resident%20-%20journey_%20-%20stockportcouncil.sharepoint.com.png" alt="Check eligibility, before you apply user flow"></a>
+When using the address picker, you should: 
+
+* Use inset text to inform the user when the address picker is restricted to Stockport addresses only.
+* Allow people to enter their postcodes in upper or lower case and with or without spaces.
+* Provide a manual option – this should be presented as a link.
 
 <br>
 
-An address lookup lets users specify a UK address by entering their postcode and selecting their address from a list. There is also an option to enter a street name or number.
+### Manual input
 
-When using an address lookup, you should:
+When using the manual input, you should: 
 
-* make it clear that it will only work for UK addresses
-* provide a manual option for people with international addresses or addresses that are missing or not properly listed in the address lookup
-* let people enter their postcodes in upper or lower case and with or without spaces
+* Make all text inputs mandatory except, Address line 2 which is optional.
+* Accommodate for long addresses using larger character allowances. For example, users who might include a flat number or house name.
+* Allow people to enter their postcodes in upper or lower case and with or without spaces.
 
+<br>
 
+#### Use the autocomplete attribute on address fields 
 
-**Allow different postcode formats**
+Use the autocomplete attribute when asking for a user’s address. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
 
-It is easier for users if you accept and ignore unwanted characters. This is better than rejecting the input and telling a user they’ve not provided a valid postcode.
+If you are asking users to enter their address in multiple fields, set the autocomplete attribute on all fields using: 
 
-You should allow postcodes that contain upper and lower case letters, no spaces, additional spaces at the beginning, middle or end and punctuation like hyphens, brackets, dashes and full stops.
+* For fields labelled ‘Postcode’
+* For fields labelled ‘Address Line 1’
+* For fields labelled ‘Address Line 2’ 
+* For fields labelled ‘Town’
+
+<br>
+
+#### Do not spellcheck user’s addresses 
+
+To make sure the user’s addresses will not be spellchecked, set the spellcheck attribute to false. 
+
 
 <br>
 
 ## Services where this pattern is used and link to test example.
 
-Please click the link to explore what serice this pattern is used in:
+Please click the link to explore what service this pattern is used in:
 [Link-to-master-file]().
 
 <br>
 
 ## Status
 
-Work in progress:
-
-* Further research is needed into understanding what Verint needs and how it handles the data such as adding a new input of house numbers/ entering other people's data.​
-* Set rules for the pattern.​
+Working progress
 
 <br>
 
 ## Error messages
 
-Error messages should be styled like this:
-
-<img src="https://user-images.githubusercontent.com/37778927/74935423-21055a00-53e0-11ea-8a5f-a30afdeb05e1.png"/>
+* Check the postcode and try again 
 
 <br>
 
@@ -105,7 +92,7 @@ Error messages should be styled like this:
 
 This pattern has a rating of: AA
 
-Accessibility testing is the process of testing the pattern for ease of use with certain disabilities.
+Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
 [Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
 
 
@@ -113,63 +100,29 @@ Accessibility testing is the process of testing the pattern for ease of use with
 
 To make it AAA, we need to:
 
-* Add voice search.
+* Add...
 
 <br>
 
 ## Code examples/links to GDS
 
  ``` js
-<fieldset class="govuk-fieldset">
-  <legend class="govuk-fieldset__legend govuk-fieldset__legend--xl">
-    <h1 class="govuk-fieldset__heading">
-      What is your address?
-    </h1>
-  </legend>
-
-  <div class="govuk-form-group">
-    <label class="govuk-label" for="address-line-1">
-      Building and street <span class="govuk-visually-hidden">line 1 of 2</span>
-    </label>
-    <input class="govuk-input" id="address-line-1" name="address-line-1" type="text" autocomplete="address-line1">
-  </div>
-
-  <div class="govuk-form-group">
-    <label class="govuk-label" for="address-line-2">
-      <span class="govuk-visually-hidden">Building and street line 2 of 2</span>
-    </label>
-    <input class="govuk-input" id="address-line-2" name="address-line-2" type="text" autocomplete="address-line2">
-  </div>
-
-  <div class="govuk-form-group">
-    <label class="govuk-label" for="address-town">
-      Town or city
-    </label>
-    <input class="govuk-input govuk-!-width-two-thirds" id="address-town" name="address-town" type="text" autocomplete="address-level2">
-  </div>
-
-  <div class="govuk-form-group">
-    <label class="govuk-label" for="address-county">
-      County
-    </label>
-    <input class="govuk-input govuk-!-width-two-thirds" id="address-county" name="address-county" type="text">
-  </div>
-
-  <div class="govuk-form-group">
-    <label class="govuk-label" for="address-postcode">
-      Postcode
-    </label>
-    <input class="govuk-input govuk-input--width-10" id="address-postcode" name="address-postcode" type="text" autocomplete="postal-code">
-  </div>
-
-</fieldset>
+<div class="govuk-form-group govuk-form-group--error">
+  <label class="govuk-label" for="address-postcode">
+    Postcode
+  </label>
+  <span id="address-postcode-error" class="govuk-error-message">
+    <span class="govuk-visually-hidden">Error:</span> Check the postcode and try again
+  </span>
+  <input class="govuk-input govuk-input--width-10 govuk-input--error" id="address-postcode" name="address-postcode" type="text" value="Not a postcode" aria-describedby="address-postcode-error" autocomplete="postal-code">
+</div>
  ```
 
 <br>
 
 ## Research into this pattern
 
-[Link to new wiki]()
+[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/#error-messages)
 
 <br>
 
@@ -182,18 +135,11 @@ To make it AAA, we need to:
 
 ## Date of creation + review date
 
-This pattern was created 20.02.20 and will be review 20.08.20
+This pattern was created **.**.** and will be review **.**.**
 
 <br>
 
 ## Discuss this pattern
-
-Pause
-
-<br>
-
-<a href="https://www.youtube.com/watch?v=UGsYyHU7XKs" target="_blank"><img src="http://img.youtube.com/vi/UGsYyHU7XKs/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="50%" border="10" /></a>
 
 
 <br>
