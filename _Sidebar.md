@@ -8,6 +8,8 @@
 <br>
 [Address picker](https://github.com/Jamesnewsham/Patterns/wiki/Address-picker)
 <br>
+[Name](https://github.com/Jamesnewsham/Patterns/wiki/Name)
+<br>
 [Check]
 <br>
 [Report an asset](https://github.com/Jamesnewsham/Patterns/wiki/Report-an-asset)
