@@ -94,6 +94,73 @@ Reassure users that they have completed a transaction and helps them understand 
 
 <br>
 
+## Success page content
+
+<br>
+
+**Logic:** if an email address is mandatory provided use:
+
+'We’ve sent you an email confirmation with this information.'
+
+<br>
+<hr>
+<br>
+
+**Logic:** If an email address is optional:
+
+'If you provided your email address when you made your payment, you’ll receive an email receipt.'
+
+<br><hr>
+
+### If making a booking:
+
+'Your appointment is: <br>
+at [time] <br>
+on [full date, for example 'Wednesday 15 January 2020'] <br>
+at [include address of appointment]
+
+Please keep a record of these details as you’ll need them if you want to contact us about your #### [booking/payment/order/appointment]
+
+<br><hr>
+
+### If required:
+
+**H2:** What happens next
+
+Notes to the content author: You should include information that is helpful to the user about what they need to do next, and could include:
+
+* What they need to take to the appointment
+* When the item will be delivered
+* How to change or cancel a booking/payment/appointment
+
+<br><hr>
+
+### My Account IAG
+
+**H3:** Manage your information in My Account
+
+'You can view your personalised Council tax information in My Account. You'll be able to view and download your latest bills and see all of your past transactions.'
+
+**Or:**
+
+**H3:** Manage your Council Tax in one place
+
+‘You can use My Account to view and manage your personalised Council Tax information. You’ll be able to view your upcoming payments and manage how you receive your bills’
+
+**Primary button:** Go to My Account
+**Secondary button:** Go to the homepage
+
+**Rules:**
+
+Only provide the ‘go back to homepage’ CTA button if there are no other primary CTA’s on the page. If there is only one My Account CTA then you can have the ‘Go back to homepage’ button too.
+
+If there is a primary CTA such as a 'document upload' button then don’t provide the ‘go back to the homepage’ button as well – as we want users to use the document upload. Three CTA buttons would be confusing to the user. You could provide a secondary CTA button: ‘Go to My Account’.
+
+<br>
+<hr>
+<br>
+
+
 ## Services where this pattern is used and link to test example.
 
 Please click the link to explore what service this pattern is used in:
