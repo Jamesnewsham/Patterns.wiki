@@ -31,7 +31,6 @@ Users can manually search the map by several different methods:
 * Click and drag to manoeuvre around the map
 * Equally, users can use the keyboard arrows
 
-<br>
 
 ### Zooming in on assets 
 
