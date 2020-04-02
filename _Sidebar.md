@@ -10,7 +10,7 @@
 <br>
 [Name](https://github.com/Jamesnewsham/Patterns/wiki/Name)
 <br>
-[Phane and email](https://github.com/Jamesnewsham/Patterns/wiki/Phone-and-email)
+[Phone and email](https://github.com/Jamesnewsham/Patterns/wiki/Phone-and-email)
 <br>
 [Check]
 <br>
